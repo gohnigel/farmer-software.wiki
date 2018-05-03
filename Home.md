@@ -1,0 +1,2 @@
+# Welcome to the farmer-software wiki!
+The software allows the customers and farmers to be able to do business transactions among each other. This will make it easier for the farmers to communicate with the customers.
